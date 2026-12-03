@@ -65,10 +65,17 @@ One fact from my own analytics (2026-07) governs the feed: a bare promo ("new po
 real specific, the shape of the idea), then stop at the threshold and point home for the payoff.
 
 1. **Hook**: the first line stops the scroll. A counterintuitive statement, a specific problem, a
-   blunt opinion. Never "I'm excited to share...".
+   blunt opinion. Never "I'm excited to share...". When the piece has an experiment or a turn (I tried
+   X and Y happened), the hook is that turn with its outcome, in the first two lines, never saved for
+   the third paragraph. The crypto-shredding post (2026-11-12) opened with "I took a real backup...
+   The customer didn't come back." and reached 7,662 impressions; the two-doors post (2026-12-03)
+   opened with "I like AI gateways", reached its turn in paragraph three, and got 129.
 2. **Body**: 3-6 paragraphs, first person, flowing prose: full sentences that connect and let the
    story breathe, never staccato one-liners. One concrete detail or turn worth reading. Leave the full
-   argument at home.
+   argument at home. Frame it around the reader's problem, not my series: no "Part 2 of the X series"
+   paragraph, which speaks only to people who already follow me. The strongest turn of the piece
+   belongs to this post: if an X or Bluesky draft in Typefully already uses it, still lead with it here
+   and tell me, so the `tweets` side can take another angle.
 3. **CTA**: one line naming what the reader gets by clicking through (the rest of the story, the how,
    the numbers), then where the link is. Where the link goes is under test: see "The link test" below.
 4. **Closing question**, optional: only one a reader can answer from their own practice without
@@ -82,7 +89,8 @@ My July analytics said "link in the first comment" does not help on my posts. Th
 post (2026-11-12) put that in doubt: published through Typefully, its link in the body came out as a
 bare `lnkd.in` with no card, and comments arrived only after an edit that moved the link to the first
 comment and added a closing question. That one post changed two things at once, so it proves nothing
-and does not count.
+and does not count. Neither does the two-doors post (2026-12-03): link in the body, but also a weak
+hook and no closing question, and no `Link test:` line.
 
 Until four posts with a link have run, two of each, alternate:
 
